@@ -17,7 +17,7 @@ The alignment:
 
 The metadata describing terL type: [terL_groups_itol_colorstrips.tsv](https://github.com/ecogenomix/PSAPhageGnms/blob/master/terL_groups_itol_colorstrips.tsv)
 
-The Genbank protein accessions: 
+The Genbank protein accessions: [terL_name_protein_map.csv](https://github.com/ecogenomix/PSAPhageGnms/edit/master/terL_name_protein_map.csv)
 
 ## Host 16S tree
 1. An alignment was generated using the [SINA](http://www.arb-silva.de/aligner/) web server.
