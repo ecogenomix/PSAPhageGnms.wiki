@@ -1,0 +1,18 @@
+Trees generated for this analysis. Trees and metadata describing nodes were integrated in [iTOL](http://itol.embl.de/index.shtml).
+
+## Phage terminase, large subunit (terL)
+1. An alignment was generated in clustalw using the BLOSUM substitution matrix.
+1. A maximum likelihood tree was generated using [raxml](http://sco.h-its.org/exelixis/web/software/raxml/index.html), the JTT amino acid substitution model, gamma model of rate heterogeneity and bootstrapped 1000 times.
+
+`raxmlHPC-PTHREADS -T 20 -f a -x 12345 -p 12345 -N 1000 -s 2014_all_terL_PSA_relatives_clustal_BLOSUM.phy -n 2014_all_terL_PSA_relatives_clustal_BLOSUM.raxml -m PROTGAMMAJTTF
+`
+
+The sequences used in the alignment:
+The alignment:
+The metadata describing terL type:
+
+## Host 16S tree
+1. An alignment was generated using the [SINA](http://www.arb-silva.de/aligner/) web server.
+
+The sequences used in the alignment:
+The alignment:
