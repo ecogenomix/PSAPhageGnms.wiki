@@ -11,9 +11,13 @@ Trees generated for this analysis. Trees and metadata describing nodes were inte
 `raxmlHPC-PTHREADS -T 20 -f a -x 12345 -p 12345 -N 1000 -s 2014_all_terL_PSA_relatives_clustal_BLOSUM.phy -n 2014_all_terL_PSA_relatives_clustal_BLOSUM.raxml -m PROTGAMMAJTTF
 `
 
-The sequences used in the alignment: 
-The alignment:
-The metadata describing terL type:
+The sequences used in the alignment: [2014_all_terL_PSA_relatives.faa](https://github.com/ecogenomix/PSAPhageGnms/blob/master/2014_all_terL_PSA_relatives.faa)
+
+The alignment: 
+
+The metadata describing terL type: 
+
+The Genbank protein accessions: 
 
 ## Host 16S tree
 1. An alignment was generated using the [SINA](http://www.arb-silva.de/aligner/) web server.
