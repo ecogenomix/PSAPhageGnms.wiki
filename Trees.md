@@ -15,7 +15,7 @@ The sequences used in the alignment: [2014_all_terL_PSA_relatives.faa](https://g
 
 The alignment: 
 
-The metadata describing terL type: 
+The metadata describing terL type: [terL_groups_itol_colorstrips.tsv](https://github.com/ecogenomix/PSAPhageGnms/blob/master/terL_groups_itol_colorstrips.tsv)
 
 The Genbank protein accessions: 
 
